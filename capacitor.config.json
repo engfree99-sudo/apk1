@@ -1,0 +1,6 @@
+{
+  "appId": "com.custody.app",
+  "appName": "دفتر العهدة",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
